@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utilities.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <div class="container flex bg-black">
+        <div class="left ">
+            <img class="cross" height=20px src="close-svgrepo-com.svg">
+            <div class="home bg-grey rounded m1 p1">
+                <div class="logo"><img src="spotify-logo.svg" height="40px"></div>
+                <ul>
+                    <li><img src="home.svg" alt="Home">Home</li>
+                    <li><img src="search.svg" alt="Search">Search</li>
+                </ul>
+            </div>
+            <div class="library bg-grey rounded m1 p1">
+                <div class="heading flex align-item">
+                    <img src="playlist-svgrepo-com.svg" height="25px">
+                    <h4>Your Library</h4>
+                </div>
+                <div class="songlist">
+                    <ul>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="right rounded m1 bg-grey">
+            <div class="header rounded">
+                <div class="nav">
+                    <div class="hamburger">
+                        <img src="menu-hamburger-svgrepo-com.svg" height="20px">
+                    </div>
+                    <img src="left-arrow-svgrepo-com.svg" height="12px">
+                    <img src="right-arrow-svgrepo-com.svg" height="12px">
+                </div>
+                <div class="btn">
+                    <button class="login">Login</button>
+                    <button class="btn1 ">Sign Up</button>
+                </div>
+            </div>
+            <div class="spotifyplaylist">
+                <h1>Spotify Playlist</h1>
+                <div class="cardcontainer">
+                </div>
+            </div>
+            <div class="playbar">
+                <div class="abovebar">
+                    <div class="songinfo">No song is playing</div>
+                    <div class="songbutton">
+                        <img id="prev" src="previous-track-button-svgrepo-com.svg" height="20px">
+                        <img id="pl" src="play-button-svgrepo-com.svg" height="30px">
+                        <img id="next" src="music-next-next-button-svgrepo-com.svg" height="20px">
+                    </div>
+                    <div class="box3">
+                        <div class="songtime">00:00</div>
+                        <div class="volume">
+                            <img class="volup" src="volume-speaker-svgrepo-com.svg" height="30px">
+                            <input type="range" name="volume" id="">
+                        </div>
+                    </div>
+                    <div class="seekbar">
+                    </div>
+                    <div class="circle"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+
+    <div class="footer-column">
+        <h4>Company</h4>
+        <p>About</p>
+        <p>Jobs</p>
+        <p>For the Record</p>
+        <p>Investors</p>
+    </div>
+
+    <div class="footer-column">
+        <h4>Communities</h4>
+        <p>For Artists</p>
+        <p>Developers</p>
+        <p>Advertising</p>
+        <p>Vendors</p>
+    </div>
+
+    <div class="footer-column">
+        <h4>Support</h4>
+        <p>Support</p>
+        <p>Free Mobile App</p>
+        <p>Import your music</p>
+        <p>Popular by Country</p>
+    </div>
+
+    <div class="footer-column">
+        <h4>Spotify Plans</h4>
+        <p>Premium Standard</p>
+        <p>Premium Platinum</p>
+        <p>Premium Student</p>
+        <p>Spotify Free</p>
+    </div>
+
+</div>
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+
